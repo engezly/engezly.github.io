@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://engezly.github.io/sitemap.xml
